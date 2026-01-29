@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Dev Connect - Dashboard</title>
+    <link rel="stylesheet" href="dashboard.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">Dev Connect</div>
+        <ul class="nav-links">
+            <li><a href="#createPostSection">Dashboard</a></li>
+            <li><a href="#profileSection">Profile</a></li>
+            <li><a href="#feedSection">Feed</a></li>
+            <li><a href="#" onclick="logout()">Logout</a></li>
+            <li><a href="./index.html"><i class="fa-solid fa-circle-user"></i></a></li>
+        </ul>
+    </nav>
+
+    <div class="content">
+        <h2>Welcome to Developer Networking Platform</h2>
+        <hr>
+
+        <h3 id="createPostSection">Create Post</h3>
+        <textarea id="postContent" placeholder="What's on your mind?"></textarea>
+
+        <hr>
+
+        <h3 id="profileSection">Your Profile</h3>
+        <input type="text" id="skills" placeholder="Add skills (Java, JS, SQL)">
+        <button onclick="addSkills()">Save Skills</button>
+        <button onclick="createPost()">Post</button>
+        <hr>
+
+        <h3 id="searchSection">Find Developers by Skill</h3>
+        <input type="text" id="searchSkill" placeholder="Enter skill (Java, JS, SQL)">
+        <button onclick="searchBySkill()">Search</button>
+        <div id="searchResults"></div>
+
+        <hr>
+
+        <h3 id="feedSection">Developer Feed</h3>
+        <div id="feed"></div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
+
+
+
